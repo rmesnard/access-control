@@ -1,0 +1,17 @@
+# https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
+name: Access Control
+version: "0.1.0"
+slug: access-control
+description: Access Control add-on
+url: "https://github.com/rmesnard/access-control/tree/main/access-control"
+arch:
+  - aarch64
+  - amd64
+init: false
+map:
+  - share:rw
+options:
+  message: "Access Control..."
+schema:
+  message: "str?"
+image: "ghcr.io/rmesnard/{arch}-addon-example"
